@@ -1,0 +1,4 @@
+interface:
+  display_name: "OSS Architecture Mentor"
+  short_description: "Trace an open-source project and build its minimal core"
+  default_prompt: "Use $oss-architecture-mentor to map this project's boundaries, explain its main capabilities, and suggest one workflow to trace next."
